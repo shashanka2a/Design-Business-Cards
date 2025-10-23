@@ -4,6 +4,7 @@ import "./globals.css";
 
 const dmSerifDisplay = DM_Serif_Display({
   subsets: ["latin"],
+  weight: "400",
   variable: "--font-dm-serif",
 });
 
